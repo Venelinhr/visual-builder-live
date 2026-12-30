@@ -1,5 +1,9 @@
 ![Visual builder](docs/banner.png)
 
+[![Demo of the Visual builder](docs/demo.gif)](https://venelinhr.github.io/visual-builder-live/demo.mp4)
+
+▶ [Watch the full video](https://venelinhr.github.io/visual-builder-live/demo.mp4) · [Open the builder](https://venelinhr.github.io/visual-builder-live/)
+
 # Visual builder
 
 ## ▶ [Open the live version](https://venelinhr.github.io/visual-builder-live/)
@@ -25,12 +29,6 @@ We tested the builder in custom setups with:
 - **Design systems**: your own colors, text styles and rules
 - **Component libraries**: real components to drag into a frame
 - **Other**
-
-## Demo
-
-[![Demo of the Visual builder](docs/demo.gif)](https://venelinhr.github.io/visual-builder-live/demo.mp4)
-
-▶ [Watch the full video](https://venelinhr.github.io/visual-builder-live/demo.mp4) · [Open the builder](https://venelinhr.github.io/visual-builder-live/)
 
 ## Who it is for
 
